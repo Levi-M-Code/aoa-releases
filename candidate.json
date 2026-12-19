@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "version": "9.9.9",
+  "released_on": "2026-12-19",
+  "notes": "https://github.com/Levi-M-Code/aoa-releases/releases/tag/v9.9.9",
+  "downloads": {
+    "windows-x64": {
+      "url": "https://github.com/Levi-M-Code/aoa-releases/releases/download/v9.9.9/made-up-9.9.9-windows-x64-setup.exe",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size": 1
+    }
+  }
+}
