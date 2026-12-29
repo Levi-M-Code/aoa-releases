@@ -1,0 +1,23 @@
+{
+ "format": 1,
+ "version": "1.0.0b4",
+ "released_on": "2026-12-28",
+ "notes": "https://github.com/Levi-M-Code/aoa-releases/releases/tag/v1.0.0b4",
+ "downloads": {
+  "windows-x64": {
+   "url": "https://github.com/Levi-M-Code/aoa-releases/releases/download/v1.0.0b4/Jobtonomy-1.0.0b4-windows-x64-setup.exe",
+   "sha256": "83440f18a5b8b4365a72c9610c1f33081806bd720c3421dc987ebcdeef0eed4b",
+   "size": 73312600
+  },
+  "macos-arm64": {
+   "url": "https://github.com/Levi-M-Code/aoa-releases/releases/download/v1.0.0b4/Jobtonomy-1.0.0b4-macos-arm64.dmg",
+   "sha256": "e8d7082b2c9dec7361105ca5e823681f40eb3854731af8427c47eacdd2fb746f",
+   "size": 110312757
+  },
+  "linux-x86_64": {
+   "url": "https://github.com/Levi-M-Code/aoa-releases/releases/download/v1.0.0b4/Jobtonomy-1.0.0b4-linux-x86_64.tar.gz",
+   "sha256": "23f7115cd54378334a34445ff1780db041f89a4d890fbcd25583fd1ad746a8c3",
+   "size": 124354810
+  }
+ }
+}
